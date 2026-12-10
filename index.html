@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms & Conditions - Tap to Earn: Play & Earn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue-top: #2563EB;
+      --blue-deep: #1D4ED8;
+      --primary: #2563EB;
+      --primary-dark: #1E40AF;
+      --primary-soft: #EFF6FF;
+      --yellow-cta: #FACC15;
+      --green-cta: #16A34A;
+      --bg: #EEF2F7;
+      --card: #FFFFFF;
+      --text: #0F172A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 40px;
+    }
+
+    /* App-Style Top Header */
+    .app-header {
+      background: linear-gradient(135deg, var(--blue-top), var(--primary-dark));
+      color: #FFFFFF;
+      padding: 28px 20px 36px;
+      border-bottom-left-radius: 26px;
+      border-bottom-right-radius: 26px;
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.2);
+      text-align: center;
+    }
+
+    .app-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 10px;
+      color: var(--yellow-cta);
+    }
+
+    .app-header h1 {
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .app-header p {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* Container */
+    .container {
+      max-width: 680px;
+      margin: -20px auto 0;
+      padding: 0 16px;
+    }
+
+    /* Switcher Pills (Same as App Buttons) */
+    .nav-pills {
+      display: flex;
+      gap: 10px;
+      background: var(--card);
+      padding: 6px;
+      border-radius: 16px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+      margin-bottom: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .nav-btn {
+      flex: 1;
+      text-align: center;
+      padding: 11px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .nav-btn.active {
+      background: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+    }
+
+    .nav-btn.inactive {
+      background: transparent;
+      color: var(--muted);
+    }
+
+    .nav-btn.inactive:hover {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    /* Content Cards */
+    .policy-card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 14px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .section-num {
+      background: var(--primary-soft);
+      color: var(--primary);
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .policy-card p {
+      font-size: 14px;
+      color: #334155;
+      margin-bottom: 8px;
+    }
+
+    .policy-card ul {
+      padding-left: 18px;
+      margin-top: 6px;
+    }
+
+    .policy-card li {
+      font-size: 14px;
+      color: #334155;
+      margin-bottom: 8px;
+    }
+
+    .policy-card li strong {
+      color: var(--text);
+    }
+
+    /* Bottom Action Button */
+    .cta-box {
+      text-align: center;
+      margin-top: 22px;
+    }
+
+    .btn-green-app {
+      display: inline-block;
+      width: 100%;
+      background: var(--green-cta);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 20px;
+      border-radius: 14px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(22, 163, 74, 0.25);
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="app-header">
+    <span class="app-badge">TAP TO EARN: PLAY & EARN</span>
+    <h1>Terms & Conditions</h1>
+    <p>Effective Date: December 2026</p>
+  </header>
+
+  <main class="container">
+    <!-- Page Switcher -->
+    <div class="nav-pills">
+      <a href="privacy.html" class="nav-btn inactive">Privacy Policy</a>
+      <a href="terms.html" class="nav-btn active">Terms & Conditions</a>
+    </div>
+
+    <div class="policy-card">
+      <div class="section-title">
+        <span class="section-num">1</span>
+        Acceptance of Terms
+      </div>
+      <p>By registering or using <strong>Tap to Earn: Play & Earn</strong>, you agree to follow these Terms and Conditions. If you disagree with any part of these terms, please discontinue using the application.</p>
+    </div>
+
+    <div class="policy-card">
+      <div class="section-title">
+        <span class="section-num">2</span>
+        User Account & Eligibility
+      </div>
+      <ul>
+        <li>Only <strong>one account per user/device</strong> is permitted.</li>
+        <li>You must provide accurate email and profile details during sign-up.</li>
+        <li>You are responsible for maintaining the security of your password.</li>
+      </ul>
+    </div>
+
+    <div class="policy-card">
+      <div class="section-title">
+        <span class="section-num">3</span>
+        Virtual Coins & Earning Rules
+      </div>
+      <ul>
+        <li>Users earn virtual coins through daily streaks, tap limits, playing listed games, and valid referrals.</li>
+        <li>Coins are virtual reward points inside the app and have no cash value outside the official redemption packages.</li>
+        <li>We reserve the right to adjust daily tap limits, game durations, and coin conversion rates at any time.</li>
+      </ul>
+    </div>
+
+    <div class="policy-card">
+      <div class="section-title">
+        <span class="section-num">4</span>
+        Withdrawals & Redemptions
+      </div>
+      <ul>
+        <li>Withdrawals can only be requested once you reach the minimum coin threshold shown in the Wallet section.</li>
+        <li>All redemption requests undergo manual or automated verification before payout.</li>
+        <li>If fake referrals, auto-clickers, VPNs, or script manipulation are detected, the account will be suspended and coins forfeited.</li>
+      </ul>
+    </div>
+
+    <div class="policy-card">
+      <div class="section-title">
+        <span class="section-num">5</span>
+        Prohibited Conduct
+      </div>
+      <p>Using bots, emulators, modded APKs, or automated scripts to bypass tap limits or game timers is strictly prohibited and will result in a permanent ban.</p>
+    </div>
+
+    <div class="policy-card">
+      <div class="section-title">
+        <span class="section-num">6</span>
+        Limitation of Liability
+      </div>
+      <p>The app is provided on an "as-is" basis. We are not responsible for temporary server downtime, third-party game interruptions, or delays caused by external payment gateways.</p>
+    </div>
+
+    <div class="cta-box">
+      <button class="btn-green-app" onclick="window.history.back()">I Agree & Return to App</button>
+    </div>
+
+    <p class="footer-note">© 2026 Tap to Earn: Play & Earn. All rights reserved.</p>
+  </main>
+
+</body>
+</html>
